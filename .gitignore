@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+*.log
+*.tmp
+~$*.xlsx
+*.bak
+chroma_db*/
+Results/
